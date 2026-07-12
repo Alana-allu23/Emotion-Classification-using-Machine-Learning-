@@ -23,8 +23,7 @@ SVM Superiority: Text fields map to high-dimensional spaces. The Linear SVC outp
 
 Naive Bayes Efficiency: Despite its strict word independence assumption, it executed instantly and locked in a robust 89.81% accuracy, highlighting its viability as a lightweight baseline.
 
-How to Run
-Open Google Colab and import the notebook.
+
 
 Upload nlp_dataset.csv into your current session storage.
 
